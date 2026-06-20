@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Иса — веб-разработчик</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#080C14;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased}
+body{display:flex;align-items:center;justify-content:center;min-height:100vh;padding:20px}
+
+.card{
+  width:100%;max-width:420px;
+  background:linear-gradient(160deg,#0d1220 0%,#111827 100%);
+  border:0.5px solid rgba(0,229,204,0.15);
+  border-radius:24px;overflow:hidden;position:relative;
+}
+
+/* mesh bg */
+.card::before{
+  content:'';position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(0,229,204,0.04) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(0,229,204,0.04) 1px,transparent 1px);
+  background-size:60px 60px;pointer-events:none;
+}
+
+/* glow */
+.glow{position:absolute;bottom:-80px;left:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(0,229,204,0.1) 0%,transparent 65%);pointer-events:none}
+.glow2{position:absolute;top:-60px;right:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(0,80,200,0.1) 0%,transparent 65%);pointer-events:none}
+
+.inner{position:relative;z-index:1;padding:32px 28px 28px}
+
+/* top */
+.eyebrow{display:flex;align-items:center;gap:8px;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(240,244,255,0.35);margin-bottom:20px}
+.eyebrow-line{width:16px;height:0.5px;background:#00E5CC;flex-shrink:0}
+
+.name{font-size:48px;font-weight:800;letter-spacing:-0.03em;color:#F0F4FF;line-height:1;margin-bottom:16px}
+
+.offer{margin-bottom:20px}
+.offer-line1{font-size:15px;font-weight:500;color:rgba(240,244,255,0.38);margin-bottom:2px}
+.offer-line2{font-size:15px;font-weight:600;color:#F0F4FF;margin-bottom:2px}
+.offer-line3{font-size:15px;font-weight:800;color:#00E5CC}
+
+.divider{width:36px;height:1px;background:linear-gradient(90deg,#00E5CC,transparent);margin:20px 0}
+
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:24px}
+.tag{font-size:10px;font-weight:600;letter-spacing:0.06em;padding:4px 10px;border-radius:20px;border:0.5px solid rgba(0,229,204,0.2);color:rgba(0,229,204,0.8);background:rgba(0,229,204,0.06)}
+
+/* contacts */
+.contacts{display:flex;flex-direction:column;gap:0;border:0.5px solid rgba(255,255,255,0.07);border-radius:14px;overflow:hidden;margin-bottom:16px}
+.contact-row{display:flex;align-items:center;gap:12px;padding:14px 16px;background:rgba(8,12,20,0.5);border-bottom:0.5px solid rgba(255,255,255,0.05);text-decoration:none;transition:background 0.2s;cursor:pointer}
+.contact-row:last-child{border-bottom:none}
+.contact-row:hover{background:rgba(0,229,204,0.06)}
+.contact-icon{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:16px;background:rgba(0,229,204,0.08);border:0.5px solid rgba(0,229,204,0.15)}
+.contact-info{flex:1}
+.contact-label{font-size:10px;color:rgba(240,244,255,0.3);letter-spacing:0.06em;text-transform:uppercase;margin-bottom:2px}
+.contact-value{font-size:13px;font-weight:600;color:#00E5CC}
+.contact-arrow{font-size:14px;color:rgba(240,244,255,0.2)}
+
+/* cta */
+.cta{display:flex;align-items:center;justify-content:center;gap:8px;background:#00E5CC;color:#080C14;font-size:14px;font-weight:700;padding:15px;border-radius:12px;text-decoration:none;transition:all 0.2s;letter-spacing:0.01em}
+.cta:hover{background:#00B8A4;transform:translateY(-1px)}
+.cta:active{transform:scale(0.98)}
+
+.footer{text-align:center;margin-top:16px;font-size:11px;color:rgba(240,244,255,0.2);letter-spacing:0.06em}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="glow"></div>
+  <div class="glow2"></div>
+  <div class="inner">
+
+    <div class="eyebrow">
+      <span class="eyebrow-line"></span>
+      Веб-разработчик · Махачкала
+    </div>
+
+    <div class="name">Иса</div>
+
+    <div class="offer">
+      <div class="offer-line1">От «хочу»</div>
+      <div class="offer-line2">до «оплачено» —</div>
+      <div class="offer-line3">один клик.</div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="tags">
+      <span class="tag">Telegram Mini Apps</span>
+      <span class="tag">Лендинги · Сайты</span>
+      <span class="tag">Боты</span>
+      <span class="tag">Telegram Ads</span>
+    </div>
+
+    <div class="contacts">
+      <a class="contact-row" href="https://t.me/Isa_tgAds" target="_blank">
+        <div class="contact-icon">✈</div>
+        <div class="contact-info">
+          <div class="contact-label">Telegram</div>
+          <div class="contact-value">@Isa_tgAds</div>
+        </div>
+        <span class="contact-arrow">→</span>
+      </a>
+      <a class="contact-row" href="https://wa.me/79882051210" target="_blank">
+        <div class="contact-icon">💬</div>
+        <div class="contact-info">
+          <div class="contact-label">WhatsApp</div>
+          <div class="contact-value">+7 988 205-12-10</div>
+        </div>
+        <span class="contact-arrow">→</span>
+      </a>
+      <a class="contact-row" href="tel:+79882051210">
+        <div class="contact-icon">📞</div>
+        <div class="contact-info">
+          <div class="contact-label">Телефон</div>
+          <div class="contact-value">+7 988 205-12-10</div>
+        </div>
+        <span class="contact-arrow">→</span>
+      </a>
+      <a class="contact-row" href="https://isa-web.ru" target="_blank">
+        <div class="contact-icon">🌐</div>
+        <div class="contact-info">
+          <div class="contact-label">Сайт</div>
+          <div class="contact-value">isa-web.ru</div>
+        </div>
+        <span class="contact-arrow">→</span>
+      </a>
+    </div>
+
+    <a class="cta" href="https://t.me/Isa_tgAds" target="_blank">
+      Обсудить проект →
+    </a>
+
+    <div class="footer">Без агентств · Без посредников</div>
+
+  </div>
+</div>
+
+</body>
+</html>
